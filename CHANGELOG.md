@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 — 2027-01-01
+
+Prose hygiene patch. No code change. Present-tense unpublished claims
+are corrected to publication truth: `mx-block-exact` 0.1.0 is live on crates.io.
+Historical build-session measurements and dated HTTP 404 records stay.
+`src/` and `tests/` are unchanged.
+
 ## 0.1.0 — 2027-01-01
 
 First CPU certificate for one MX block GEMM output.
@@ -16,4 +23,4 @@ First CPU certificate for one MX block GEMM output.
 - GPU native arm on the RTX 4050: `CouldNotLook`. Qwen3-8B cross-vendor
   training is out of scope.
 
-This release is not published.
+This release was not published at the 0.1.0 session. Subsequently published on crates.io.

@@ -59,4 +59,4 @@ Failure to certify fixture B is recorded as `recompute-required`. `wrong_result=
 - Qwen3-8B training across MI350X and GB200: out of scope.
 - CertiSum's reported 99.2% and latency figures were not re-measured. The paper does not print the raw GEMM-output denominator for 99.2%.
 
-Nothing was published.
+Nothing was published in that session. Subsequently published on crates.io (max 0.1.0 at this prose correction).
