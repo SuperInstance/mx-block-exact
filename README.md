@@ -107,7 +107,7 @@ certificate path itself takes logical codes and names that packing
 `dyadic-exact` declares Rust 1.74. This crate declares Rust 1.75, because
 `float-rounding-cert` 0.1.0 and `determinism-cert` 0.1.3 declare 1.75.
 
-The crate has no third-party dependencies. `publish = false`.
+The crate has no third-party dependencies. `publish = false` at the 0.1.0 session. Subsequently published on crates.io (max 0.1.0 at this prose correction).
 
 ## License
 
